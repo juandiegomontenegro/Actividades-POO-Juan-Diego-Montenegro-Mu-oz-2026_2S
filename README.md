@@ -37,13 +37,13 @@
 
 [actividad-4_ejercicio-4.2.py](https://github.com/user-attachments/files/36188855/actividad-4_ejercicio-4.2.py)
 
-[actividad-4_ejersicio-4.5.py](https://github.com/user-attachments/files/36188859/actividad-4_ejersicio-4.5.py)
-
-[actividad-4_ejercicio4.4.py](https://github.com/user-attachments/files/36188858/actividad-4_ejercicio4.4.py)
-
 [actividad-4_ejercicio-4.3.py](https://github.com/user-attachments/files/36188857/actividad-4_ejercicio-4.3.py)
 
-#  Actividad: actividad 5 - individual (20%)
-[actividad-5_ejersicio-5.2.py](https://github.com/user-attachments/files/36188876/actividad-5_ejersicio-5.2.py)
+[actividad-4_ejercicio-4.4.py](https://github.com/user-attachments/files/36188858/actividad-4_ejercicio4.4.py)
 
+[actividad-4_ejersicio-4.5.py](https://github.com/user-attachments/files/36188859/actividad-4_ejersicio-4.5.py)
+
+#  Actividad: actividad 5 - individual (20%)
 [actividad-5_ejersicio-5.1.py](https://github.com/user-attachments/files/36188877/actividad-5_ejersicio-5.1.py)
+
+[actividad-5_ejersicio-5.2.py](https://github.com/user-attachments/files/36188876/actividad-5_ejersicio-5.2.py)
