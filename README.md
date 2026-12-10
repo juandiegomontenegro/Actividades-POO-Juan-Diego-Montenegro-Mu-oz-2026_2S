@@ -5,7 +5,7 @@
 ## Estudiante: Juan Diego Montenegro Muñoz
 ## Docente: Walter Hugo Arboleda Mazo
 
-# Actividad: Actividad 1 - Individual (10%)
+# Actividad: actividad 1 - Individual (10%)
 [actividad-1_ejercicio_04.py](https://github.com/user-attachments/files/32366169/actividad-1_ejercicio_04.py)
 
 [actividad-1_ejercicio_05.py](https://github.com/user-attachments/files/32366186/actividad-1_ejercicio_05.py)
@@ -16,7 +16,7 @@
 
 [actividad-1_ejercicio_17.py](https://github.com/user-attachments/files/32366197/actividad-1_ejercicio_17.py)
 
-#  Actividad: Actividad 2 - individual (20%)
+#  Actividad: actividad 2 - individual (20%)
 [actividad-2_ejercicio-2.1.py](https://github.com/user-attachments/files/33228961/actividad-2_ejercicio-2.1.py)
 
 [actividad-2_ejercicio-2.2.py](https://github.com/user-attachments/files/33228966/actividad-2_ejercicio-2.2.py)
@@ -27,10 +27,23 @@
 
 [actividad-2_ejercicio-2.5.py](https://github.com/user-attachments/files/33228972/actividad-2_ejercicio-2.5.py)
 
-#  Actividad: Actividad 3 - individual (10%)
+#  Actividad: actividad 3 - individual (10%)
 [actividad-3_ejersicio-3.1.py](https://github.com/user-attachments/files/33738066/actividad-3_ejersicio-3.1.py)
 
 [actividad-3_ejercicio-3.2.py](https://github.com/user-attachments/files/33738091/actividad-3_ejercicio-3.2.py)
 
+#  Actividad: actividad 4 - individual (20%)
+[actividad-4_ejercicio-4.1.py](https://github.com/user-attachments/files/36188853/actividad-4_ejercicio-4.1.py)
 
+[actividad-4_ejercicio-4.2.py](https://github.com/user-attachments/files/36188855/actividad-4_ejercicio-4.2.py)
 
+[actividad-4_ejersicio-4.5.py](https://github.com/user-attachments/files/36188859/actividad-4_ejersicio-4.5.py)
+
+[actividad-4_ejercicio4.4.py](https://github.com/user-attachments/files/36188858/actividad-4_ejercicio4.4.py)
+
+[actividad-4_ejercicio-4.3.py](https://github.com/user-attachments/files/36188857/actividad-4_ejercicio-4.3.py)
+
+#  Actividad: actividad 5 - individual (20%)
+[actividad-5_ejersicio-5.2.py](https://github.com/user-attachments/files/36188876/actividad-5_ejersicio-5.2.py)
+
+[actividad-5_ejersicio-5.1.py](https://github.com/user-attachments/files/36188877/actividad-5_ejersicio-5.1.py)
