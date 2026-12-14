@@ -1,4 +1,4 @@
-<img width="395" height="506" alt="images-Photoroom" src="https://github.com/user-attachments/assets/1f9a67ef-1b15-4a77-b599-d4b3c35b25d7" />
+[actividad-6_ejercicio-6.1.py](https://github.com/user-attachments/files/36353123/actividad-6_ejercicio-6.1.py)<img width="395" height="506" alt="images-Photoroom" src="https://github.com/user-attachments/assets/1f9a67ef-1b15-4a77-b599-d4b3c35b25d7" />
 
 #  UNIVERSIDAD NACIONAL DE COLOMBIA
 # PROGRAMACIÓN ORIENTADA A OBJETOS 2026-2S
@@ -47,3 +47,8 @@
 [actividad-5_ejersicio-5.1.py](https://github.com/user-attachments/files/36188877/actividad-5_ejersicio-5.1.py)
 
 [actividad-5_ejersicio-5.2.py](https://github.com/user-attachments/files/36188876/actividad-5_ejersicio-5.2.py)
+
+#  Actividad: actividad 6 - individual (20%)
+
+[actividad-6_ejercicio-6.1.py](https://github.com/user-attachments/files/36353139/actividad-6_ejercicio-6.1.py)
+
